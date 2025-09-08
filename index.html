@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Clean Air Catalyst Program</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      color: #111;
+    }
+
+    /* Header */
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 1rem 2rem;
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      font-weight: bold;
+      font-size: 1.2rem;
+      color: #d49f2d;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 2rem;
+      margin: 0;
+      padding: 0;
+    }
+
+    nav ul li a {
+      text-decoration: none;
+      color: #111;
+      font-weight: 500;
+      font-size: 1.2rem; /* Add this line and adjust the value */
+    }
+
+     nav ul li a:hover {
+      color: #2b6cb0;
+      /* This creates the green box on hover */
+      border-color: #2b7a2b; 
+    }
+
+
+    /* Hero section */
+    .hero {
+      display: flex;
+      flex-wrap: wrap;
+      min-height: 90vh;
+    }
+
+    .hero-text {
+      flex: 1;
+      padding: 4rem 3rem;
+    }
+
+    .hero-text h2 {
+      font-size: 1rem;
+      font-weight: normal;
+      color: #444;
+      margin-bottom: 1rem;
+    }
+
+    .hero-text h1 {
+      font-size: 2.5rem;
+      line-height: 1.2;
+    }
+
+    .hero-text h1 span {
+      color: #2b7a2b;
+      font-weight: bold;
+    }
+
+    .hero-text p {
+      margin-top: 1.5rem;
+      font-size: 1.1rem;
+      line-height: 1.6;
+      max-width: 600px;
+    }
+
+    .hero-image {
+      flex: 1;
+      background: url("cleanair.png") no-repeat center center/cover;
+      min-height: 400px;
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      .hero {
+        flex-direction: column;
+      }
+      .hero-text {
+        padding: 2rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <div class="logo">Clean Air Catalyst</div>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="transport.html">Transport Emission</a></li>
+        <li><a href="waste.html">Waste Emission</a></li>
+        <li><a href="household.html">Household Fuel Emission</a></li>
+        <li><a href="eateries.html">Eateries Emission</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-text">
+      <h1>Clean Air Catalyst Program</h1>
+      <h2>
+        The Emissions Inventory (EI) Tool is showcases data on emissions from different sources of air pollution in Nairobi.  
+      </h2>
+      <p>
+        The purpose of this tool is to raise awareness of the priority sources of pollution in Nairobi while producing evidence for analyzing the impacts of emissions on health, gender equity, and the climate.
+      </p>
+    </div>
+    <div class="hero-image"></div>
+  </section>
+</body>
+</html>
